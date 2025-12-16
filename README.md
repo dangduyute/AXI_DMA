@@ -1,30 +1,27 @@
 # Mini DMA AXI – RTL Design, Testbench & C Program
 
-This project implements a **Mini Direct Memory Access (DMA) controller** using **Verilog RTL**, combined with a **Linux userspace C program** for software control.  
-The DMA is configured through an **AXI4-Lite slave interface** and performs memory-to-memory data transfers via an **AXI master interface**.
+This project implements a **Mini Direct Memory Access (DMA) controller** using **Verilog**, combined with a **Linux userspace C program** for software control.  
+The DMA is configured through an **AXI4 slave interface** and performs memory-to-memory data transfers via an **AXI master interface**.
 
 A **SystemVerilog testbench** is provided to verify the RTL design, and a **C program** demonstrates how the DMA can be controlled from software using memory-mapped I/O.
-
-This project is intended for **FPGA / front-end VLSI learning**, with emphasis on **HW/SW co-design**, AXI protocol, and RTL verification.
-
 ---
 
 ## 1. RTL Design
 
-The RTL implementation is written in **synthesizable Verilog** and divided into modular components.
+The RTL implementation is written in **Verilog** and divided into modular components.
 
 ### 1.1 Top-Level Module
 The top-level module integrates:
-- AXI4-Lite slave (control path)
-- AXI master interface (data path)
+- AXI4 slave interface
+- AXI master interface 
 - DMA core logic
 
 It connects software-visible registers to the DMA datapath and exposes status information.
 
 ---
 
-### 1.2 AXI4-Lite Slave Interface
-The AXI4-Lite slave module provides a **memory-mapped register interface** for software control.
+### 1.2 AXI4 Slave Interface
+The AXI4 slave module provides a **memory-mapped register interface** for software control.
 
 Main registers:
 - **CONTROL**: start and reset control
