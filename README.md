@@ -4,6 +4,7 @@ This project implements a **Mini Direct Memory Access (DMA) controller** using *
 The DMA is configured through an **AXI4 slave interface** and performs memory-to-memory data transfers via an **AXI master interface**.
 
 A **SystemVerilog testbench** is provided to verify the RTL design, and a **C program** demonstrates how the DMA can be controlled from software using memory-mapped I/O.
+
 ---
 
 ## 1. RTL Design
