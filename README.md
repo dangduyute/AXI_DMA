@@ -1,4 +1,4 @@
-# Mini DMA AXI – RTL Design, Testbench & C Program
+# Mini DMA AXI
 
 This project implements a **Mini Direct Memory Access (DMA) controller** using **Verilog**, combined with a **Linux userspace C program** for software control.  
 The DMA is configured through an **AXI4 slave interface** and performs memory-to-memory data transfers via an **AXI master interface**.
